@@ -13,7 +13,7 @@ export default function Scoreboard() {
       score: player.score +1,
     });
   }
-
+ 
   function handleFirstNameChange(e) {
     setPlayer({
       ...player,
